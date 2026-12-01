@@ -7,16 +7,16 @@ An unofficial, portable Windows audio player combining a modern x64 WPF interfac
 ## ⬇ Download
 
 <!-- ALIENOV-RELEASE:BEGIN -->
-## Current portable release: beta 0.4.5
+## Current portable release: beta 0.4.6
 
-**[Download the complete Windows x64 portable ZIP](https://github.com/hawkedw/foobar2000-alienov-edition/releases/download/v0.4.5/foobar2000-Alienov-edition-beta-0.4.5-win-x64.zip)**
+**[Download the complete Windows x64 portable ZIP](https://github.com/hawkedw/foobar2000-alienov-edition/releases/download/v0.4.6/foobar2000-Alienov-edition-beta-0.4.6-win-x64.zip)**
 
 **GitHub Code > Download ZIP is NOT the portable distribution. Use the release asset above.**
 
-- Size: 204556569 bytes.
-- SHA-256: `D0300C6700767D4F43909A1F50B4E3BCA882A5E18DA5250D32CEE4F4E32DD8E2`
-- [Release notes](https://github.com/hawkedw/foobar2000-alienov-edition/releases/tag/v0.4.5)
-- [SHA256SUMS.txt](https://github.com/hawkedw/foobar2000-alienov-edition/releases/download/v0.4.5/SHA256SUMS.txt)
+- Size: 204822413 bytes.
+- SHA-256: `267BD1CFAC185AA7DA33D7DDD53D332249BB8D784B9A3327BC77BFF80D063571`
+- [Release notes](https://github.com/hawkedw/foobar2000-alienov-edition/releases/tag/v0.4.6)
+- [SHA256SUMS.txt](https://github.com/hawkedw/foobar2000-alienov-edition/releases/download/v0.4.6/SHA256SUMS.txt)
 
 Package integrity and updater-contract checks passed. Runtime acceptance and remaining NOT VERIFIED scenarios are described in the release notes. Existing profiles are preserved; fresh installs receive the configured factory UI. Third-party terms and redistribution limitations remain disclosed in the notices and release notes.
 
