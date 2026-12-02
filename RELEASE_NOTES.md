@@ -1,12 +1,14 @@
-# foobar2000 Alienov edition beta 0.4.6
+# foobar2000 Alienov edition beta 0.4.7
 
-- **Telegram:** Sign in by QR or phone with delivery details, resend when the server permits it, and two-step or supported email verification. Existing sessions are preserved. Progressive playback and Retry handle interrupted downloads, and Waveform becomes available after verified completion.
-- **Telegram Music and Save to Library:** The portable folder uses readable filenames and migrates eligible owned downloads. Save to Library requires a permanent Music destination and can prompt for one when no root is configured.
-- **Local library and Search:** Local folders reconcile in the background, including when a root returns. Track identities and analysis caches stay intact. Search preserves selection and scroll position across refreshes and keeps long rows within the viewport.
-- **Biography:** Improved identity matching and recovery of verified cached text, country, photos and discography. Availability depends on a verifiable artist identity and the external providers. Last.fm availability remains provider-dependent.
-- **Desktop:** The first-run dialog and File menu offer Local Music and Telegram. Ctrl+O adds a Music folder and Ctrl+P opens Preferences. Docked panels resize freely. The centered file-drop picker can create a playlist or insert at the start of an existing one. External drops require eligible files inside configured Music roots.
-- **Audio and CUE:** Dither is off for fresh installs and is turned off once on a verified upgrade from 0.4.5. Stop playback before changing it. The player continues deferred CUE cleanup after its audio backend closes on ordinary exit, and regenerates needed descriptors in the hidden cache inside the Music root.
+- Codec and bitrate stay in place when the update indicator appears. Background library checks display one stable status while work remains pending.
+- Select an output device in Preferences. Primary Sound Driver remains the factory default.
+- Experimental ASIO Setup shows installed drivers, verifies optional dependencies and runs a read-only check of an already qualified route. Optional dependencies are downloaded on demand from pinned official sources. The portable package does not include third-party ASIO binaries or installers.
+- Previously qualified ASIO routes can use conditional PPHS for the verified rates. Enable **Resample unsupported sample rates** and apply while stopped. The verified built-in component installs before the next qualified owned start. A saved opt-in can restore a missing copy. An unrecognized file is preserved and needs manual review with the backend stopped. General route qualification and automatic switching between outputs are deferred.
 
-Back up the closed portable installation before updating. An upgrade directly from 0.4.4 starts stopped on its first launch. If the native playlist points at an old generated CUE, open the track from MAIN to rebuild the descriptor. The build is unsigned. A transient native MilkDrop/Shpeck caption can appear during startup. Existing third-party terms apply. The included QRCoder encoder is distributed under its MIT license.
+## ASIO tester guide
 
-Automatic cleanup at a physical volume root and clean-Windows coverage remain NOT VERIFIED. Existing third-party redistribution, corresponding-source and notice obligations remain in force.
+1. Stop playback and open **Preferences → Playback → Output → Set up ASIO…**. The driver list shows registrations and whether the corresponding image is x86 or x64. The legacy backend needs x86.
+2. Use **Check existing route** for a read-only preflight. A driver or component can be installed without having a qualified route. Qualification requires the exact native component, driver, mapping and hardware format checks. New hardware routes cannot yet be qualified for playback. Unqualified routes remain unavailable. Primary Sound Driver is the normal fallback and requires explicit Apply when changing an existing selection.
+3. Turn on **Enable detailed ASIO logging**, then reproduce the issue. Use **Export diagnostics** and **Open logs folder**. The portable `logs` folder contains the ASIO logs and a timestamped `ASIO-diagnostics-…zip`. Review the ZIP before sharing it. It contains a summary and filtered evidence. The player never sends it automatically. Existing general application logs remain in the portable profile.
+
+The software is unsigned. Clean-Windows coverage, general ASIO hardware qualification and measured negotiated ASIO formats remain NOT VERIFIED. The transient native MilkDrop caption and existing third-party redistribution obligations still apply.

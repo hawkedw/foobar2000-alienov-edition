@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.7 - beta
+
+- Codec and bitrate stay in place when the update indicator appears. Background library checks display one stable status while work remains pending.
+- Select an output device in Preferences. Primary Sound Driver remains the factory default.
+- Experimental ASIO Setup shows installed drivers, verifies optional dependencies and runs a read-only check of an already qualified route. Optional dependencies are downloaded on demand from pinned official sources. The portable package does not include third-party ASIO binaries or installers.
+- Previously qualified ASIO routes can use conditional PPHS for the verified rates. Enable **Resample unsupported sample rates** and apply while stopped. The verified built-in component installs before the next qualified owned start. A saved opt-in can restore a missing copy. An unrecognized file is preserved and needs manual review with the backend stopped. General route qualification and automatic switching between outputs are deferred.
+
 ## 0.4.6 - beta
 
 - **Telegram:** Sign in by QR or phone with delivery details, resend when the server permits it, and two-step or supported email verification. Existing sessions are preserved. Progressive playback and Retry handle interrupted downloads, and Waveform becomes available after verified completion.
