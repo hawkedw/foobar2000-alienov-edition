@@ -1,14 +1,19 @@
-# foobar2000 Alienov edition beta 0.4.7
+# foobar2000 Alienov edition beta 0.4.8
 
-- Codec and bitrate stay in place when the update indicator appears. Background library checks display one stable status while work remains pending.
-- Select an output device in Preferences. Primary Sound Driver remains the factory default.
-- Experimental ASIO Setup shows installed drivers, verifies optional dependencies and runs a read-only check of an already qualified route. Optional dependencies are downloaded on demand from pinned official sources. The portable package does not include third-party ASIO binaries or installers.
-- Previously qualified ASIO routes can use conditional PPHS for the verified rates. Enable **Resample unsupported sample rates** and apply while stopped. The verified built-in component installs before the next qualified owned start. A saved opt-in can restore a missing copy. An unrecognized file is preserved and needs manual review with the backend stopped. General route qualification and automatic switching between outputs are deferred.
+- Improve Biography recovery when a provider is unavailable. Reuse verified artist information and recover matching album context where evidence is sufficient.
+- Improve Telegram playback, seeking and Save to Library. Keep cached audio in use until playback has safely released it.
+- Improve natural advances at the end of local MP3 tracks and keep Shuffle moving when an ALAC successor cannot be prepared. Repair playback of supported ALAC files with a short final packet.
+- Improve DirectSound compatibility for the verified DSD256 case using a PCM representation. The conversion is not bit-perfect DSD.
+- Recover supported SACD metadata and protect startup when Windows is waiting for a native security confirmation. Already supported native DST playback remains available.
+- Open the integrated Diagnostics Center from Help or ASIO Setup. Review and copy the compact report, or save the full TXT report with structured JSON included. Review the export before sharing it.
+- Keep existing qualified ASIO routes, conditional PPHS and the optional component and driver installers. ASIO remains experimental. New route enrollment is unavailable in this release.
+- Output Preferences highlights when playback must stop before an Apply or OK, and keeps pending changes. Right-click empty Library Tree space to add a local folder or Telegram source.
+- Show preparation status during DSD256 conversion for Primary Sound Driver. A verified ASIO route with an unsupported 352.8 kHz request now reports the problem in the player before dispatching it to the native backend.
+- Keep verified Biography results across supported album edition names. Diagnostics includes structured provider, identity, playback and preparation evidence with report-local operation labels.
+- Install this intermediate update before the later 0.4.9 FFmpeg update. The existing updater selects the appropriate version and asks before each installation.
 
-## ASIO tester guide
+Waveform and compatibility playback for raw SACD ISO chapters need the decoder planned for 0.4.9. Beta 0.4.8 rejects affected raw tracks safely. This build remains unsigned. General ASIO qualification, universal clean-Windows coverage, and hardware-specific stream formats remain NOT VERIFIED. Existing third-party redistribution and source/notice obligations, and the transient native MilkDrop caption, remain disclosed.
 
-1. Stop playback and open **Preferences → Playback → Output → Set up ASIO…**. The driver list shows registrations and whether the corresponding image is x86 or x64. The legacy backend needs x86.
-2. Use **Check existing route** for a read-only preflight. A driver or component can be installed without having a qualified route. Qualification requires the exact native component, driver, mapping and hardware format checks. New hardware routes cannot yet be qualified for playback. Unqualified routes remain unavailable. Primary Sound Driver is the normal fallback and requires explicit Apply when changing an existing selection.
-3. Turn on **Enable detailed ASIO logging**, then reproduce the issue. Use **Export diagnostics** and **Open logs folder**. The portable `logs` folder contains the ASIO logs and a timestamped `ASIO-diagnostics-…zip`. Review the ZIP before sharing it. It contains a summary and filtered evidence. The player never sends it automatically. Existing general application logs remain in the portable profile.
+## Required update step for 0.4.6 and 0.4.7
 
-The software is unsigned. Clean-Windows coverage, general ASIO hardware qualification and measured negotiated ASIO formats remain NOT VERIFIED. The transient native MilkDrop caption and existing third-party redistribution obligations still apply.
+Keep this release available as the mandatory intermediate version. Its asset is `foobar2000-Alienov-edition-beta-0.4.8-win-x64.zip`. From 0.4.9 onwards the updater requires the `-updater-v2.zip` suffix. Older compatible clients select 0.4.8 automatically and retain the normal consent step. The FFmpeg replacement is planned for 0.4.9.
