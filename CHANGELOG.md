@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.9 - beta
+
+- Drop music folders on Library Tree, MAIN or a custom playlist. Known folders reuse their library source; a custom playlist adds the indexed tracks without replacing existing entries.
+- Right-click a local root to open, refresh, disable, enable or remove it. Preferences uses the Enabled checkbox. Disabling keeps the index and existing track links. Removing a source leaves media files intact.
+- Existing playlist entries now show when a source goes missing. Re-add the unchanged files at their original locations to play those entries again. When a match cannot be verified, the old entries stay unavailable.
+- Fix a rare case where playback stopped at the end of a constant-bitrate MP3 instead of advancing in Shuffle. Manual Stop still ends playback. Diagnostics now reports the end-of-track decision and what happened to the next selection.
+- Open Preferences → Playback → Output → Set up ASIO to configure a local FlexASIO stereo map. The wizard checks the x86 driver, isolated playback, the saved native selection and the same map after restart. Select a verified route explicitly in Output and apply it. Primary Sound Driver remains the default.
+- Restore a qualified USB route after a port change with playback stopped. Automatic recovery requires prior consent and a unique physical identity. Otherwise confirm the device in ASIO Setup. Existing driver settings are retained.
+- Conditional PPHS remains opt-in. The updated component can handle additional high input rates on the qualified USB route. This is PCM resampling. An older optional component keeps its original capabilities. Existing driver profiles and unknown components are not overwritten.
+- ASIO remains experimental. A Realtek shared stereo Float32 48 kHz test requires actual stream evidence. Realtek and Lynx playback remain unverified. A 64-bit driver cannot load in the x86 audio host. Use Help → Diagnostics to review test evidence and export a local report.
+- Prepare supported stereo SACD ISO chapters as PCM and display per-chapter Waveform with the replacement FFmpeg decoder. Preparation may take time on a first play. Native DST playback remains available where supported.
+- Reclaim verified completed updates and obsolete backups at startup. Interrupted operations, recovery material and unknown files are retained.
+
 ## 0.4.8 - beta
 
 - Improve Biography recovery when a provider is unavailable. Reuse verified artist information and recover matching album context where evidence is sufficient.

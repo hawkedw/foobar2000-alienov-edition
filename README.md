@@ -7,20 +7,22 @@ An unofficial, portable Windows audio player combining a modern x64 WPF interfac
 ## ⬇ Download
 
 <!-- ALIENOV-RELEASE:BEGIN -->
-## Current portable release: beta 0.4.8
+## Current portable release: beta 0.4.9
 
-**[Download the complete Windows x64 portable ZIP](https://github.com/hawkedw/foobar2000-alienov-edition/releases/download/v0.4.8/foobar2000-Alienov-edition-beta-0.4.8-win-x64.zip)**
+**[Download the complete Windows x64 portable ZIP](https://github.com/hawkedw/foobar2000-alienov-edition/releases/download/v0.4.9/foobar2000-Alienov-edition-beta-0.4.9-win-x64-updater-v2.zip)**
 
 **GitHub Code > Download ZIP is NOT the portable distribution. Use the release asset above.**
 
-- Size: 205100398 bytes.
-- SHA-256: `346931D1BCBBE478820EABCE9C3F23E30B6639709AFA8375236E36895CA62B1A`
-- [Release notes](https://github.com/hawkedw/foobar2000-alienov-edition/releases/tag/v0.4.8)
-- [SHA256SUMS.txt](https://github.com/hawkedw/foobar2000-alienov-edition/releases/download/v0.4.8/SHA256SUMS.txt)
+- Size: 168418767 bytes.
+- SHA-256: `ECD7688546FBFE1923EF93E875FFC3E55D0F1B85E8DBF825CCF6EC4C63D71EEE`
+- [Release notes](https://github.com/hawkedw/foobar2000-alienov-edition/releases/tag/v0.4.9)
+- [SHA256SUMS.txt](https://github.com/hawkedw/foobar2000-alienov-edition/releases/download/v0.4.9/SHA256SUMS.txt)
 
 Package integrity and updater-contract checks passed. Runtime acceptance and remaining NOT VERIFIED scenarios are described in the release notes. Existing profiles are preserved; fresh installs receive the configured factory UI. Third-party terms and redistribution limitations remain disclosed in the notices and release notes.
 
+[FFmpeg corresponding source and build instructions](https://github.com/hawkedw/foobar2000-alienov-edition/releases/download/v0.4.9/FFmpeg-840e827cc0-alienov-lgpl-corresponding-source.zip) - SHA-256 240FF2531EC46898D6D921FD0DE436D8E1E0DB2959C367045C7F8A9B3B7397E6
 
+**Updating from 0.4.6 or 0.4.7?** Install [beta 0.4.8](https://github.com/hawkedw/foobar2000-alienov-edition/releases/tag/v0.4.8) first. Restart and confirm the second update to 0.4.9. Keep a backup of the entire portable installation.
 <!-- ALIENOV-RELEASE:END -->
 
 ## Getting started
